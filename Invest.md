@@ -1,2 +1,0 @@
-1. You can directly donate to the people who are working on this project [here](https://paypal.me/pools/c/86PGptjgm3)
-2. Open is looking currently looking for companies or open sourced projects that have experience in designing web platforms and/or have large market share in an internet service. They would be willing to commit company/project to the company and be associated under Open.
